@@ -245,7 +245,7 @@ Valeu ao [@eduardomrigo](https://x.com/eduardomrigo) pelo toque.
 
 O Pega Oferta é grátis para sempre. O pedágio é outro, e não custa nada:
 
-1. Seguir o **[@mongarde_](https://x.com/mongarde_)** no X.
+1. Seguir o **[@CaioMCampod](https://x.com/CaioMCampod)** no X.
 2. Cadastrar o seu projeto no ranking do **[mamaevireidev.com.br](https://mamaevireidev.com.br)**.
 3. Dar uma força ao **[Clara Finance](https://github.com/cesaroeduardo/clara-finance?utm_source=mamaevireidev&utm_medium=ranking&utm_campaign=clara-finance&mvd_cid=zVTQdltE9CLQS7Yf)**, projeto de um amigo (uma estrela já ajuda).
 4. Seguir o **[@joaoedicao](https://x.com/joaoedicao)** no X.
@@ -279,7 +279,7 @@ Nada de tag minha aqui dentro: cada pessoa cola as dela no painel, e tudo fica n
 Precisa do [Node.js 22.5+](https://nodejs.org) (Mac, Windows ou Linux). O banco é SQLite nativo do Node, não precisa instalar nada além disso.
 
 ```bash
-git clone https://github.com/matheusmongarde/pega-oferta.git
+git clone https://github.com/CREATIV-AI-TECNOLOGIA/pega-oferta.git
 cd pega-oferta
 ./instalar.sh        # no Windows: instalar.bat (ou dois cliques nele)
 ```
@@ -413,9 +413,9 @@ scripts/tudo.mjs    sobe tudo junto + coletor de 20s + piloto
 
 Ao usar o pega-oferta você aceita os **[Termos de uso](TERMOS.md)**. O resumo: o software roda na **sua** máquina e o autor não tem acesso a ela. **Cada um é responsável pelo próprio grupo**: o que divulga, as regras dos programas de afiliados e das plataformas (inclusive o risco de banimento no WhatsApp), a LGPD e os termos dos sites de terceiros que ligar como fonte. O painel pede o aceite na criação da conta e de novo a cada versão nova dos termos.
 
-O pega-oferta não tem parceria com nenhuma loja, agregador ou plataforma citada. Se você é dono de um site usado como fonte e não quer que ele apareça, abra uma issue ou fale com o [@mongarde_](https://x.com/mongarde_) que a fonte sai do projeto.
+O pega-oferta não tem parceria com nenhuma loja, agregador ou plataforma citada. Se você é dono de um site usado como fonte e não quer que ele apareça, abra uma issue ou fale com o [@CaioMCampod](https://x.com/CaioMCampod) que a fonte sai do projeto.
 
-MIT. Use, mude, venda o seu grupo com ele. Só não esquece de seguir o [@mongarde_](https://x.com/mongarde_).
+MIT. Use, mude, venda o seu grupo com ele. Projeto criado originalmente por [@mongarde_](https://x.com/mongarde_) (Matheus Mongarde); este fork é mantido por Caio Campos.
 
 ## Bugs e PRs
 
